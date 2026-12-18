@@ -1,0 +1,61 @@
+<div align="center">
+
+<img src="assets/welcome.gif" alt="Hello, world. I'm Khavish" width="720">
+
+<br>
+
+<img src="assets/terminal.gif" alt="terminal: whoami" width="560">
+
+<!-- TODO: replace the LinkedIn, Reddit and X links below with your real profile URLs -->
+<a href="https://github.com/khavishauckaloo"><img src="assets/social_github.gif" width="56" alt="GitHub" title="GitHub"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/your-username"><img src="assets/social_linkedin.gif" width="56" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
+<a href="https://www.reddit.com/user/your-username"><img src="assets/social_reddit.gif" width="56" alt="Reddit" title="Reddit"></a>&nbsp;&nbsp;
+<a href="https://x.com/your-username"><img src="assets/social_x.gif" width="56" alt="X" title="X"></a>
+
+</div>
+
+<br>
+
+hey there, i'm **Khavish** 👋 i write code, i'm a big music lover, and yes, i will say hi to your dog before i say hi to you. 🐶
+based in 🇲🇺 Mauritius.
+
+<div align="center">
+
+<img src="assets/dog.gif" height="72" align="middle" alt="dog on a laptop"> &nbsp; **code** + <img src="assets/music.gif" height="56" align="middle" alt="music notes"> **music** + 🐕 **dogs** = perfect vibe
+
+</div>
+
+<br>
+
+<div align="center">
+<img src="assets/equalizer.gif" alt="equalizer" width="560">
+<br>
+<sub>♪ now playing: <a href="https://youtu.be/tXxjrwk2-r8">UB40 - Kingston Town</a></sub>
+</div>
+
+<br>
+
+### See what I am currently doing: <img src="assets/hot.gif" align="middle" alt="new">
+
+<!--RECENT_ACTIVITY:start-->
+loading my latest project... (this refreshes automatically every 6 hours)
+<!--RECENT_ACTIVITY:end-->
+
+👉 [**see all my repos**](https://github.com/khavishauckaloo?tab=repositories)
+
+<br>
+
+<div align="center">
+
+<img src="https://hits.sh/github.com/khavishauckaloo.svg?label=VISITORS&color=00aa44&labelColor=222222&style=flat-square" alt="visitors" align="middle">
+<img src="assets/b_dog.gif" alt="dog friendly" align="middle">
+<img src="assets/b_music.gif" alt="i love music" align="middle">
+<img src="assets/b_netscape.gif" alt="best viewed in netscape" align="middle">
+<img src="assets/b_coffee.gif" alt="powered by coffee" align="middle">
+<img src="assets/b_code.gif" alt="no sleep just code" align="middle">
+
+</div>
+
+<br>
+
+<img src="assets/mario.gif" alt="mario running" width="100%">
