@@ -8,9 +8,9 @@
 
 <!-- TODO: replace the LinkedIn, Reddit and X links below with your real profile URLs -->
 <a href="https://github.com/khavishauckaloo"><img src="assets/social_github.gif" width="56" alt="GitHub" title="GitHub"></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/your-username"><img src="assets/social_linkedin.gif" width="56" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
-<a href="https://www.reddit.com/user/your-username"><img src="assets/social_reddit.gif" width="56" alt="Reddit" title="Reddit"></a>&nbsp;&nbsp;
-<a href="https://x.com/your-username"><img src="assets/social_x.gif" width="56" alt="X" title="X"></a>
+<a href="https://www.linkedin.com/in/khavishauckaloo/"><img src="assets/social_linkedin.gif" width="56" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
+<a href="https://www.reddit.com/user/Legal_Service7920/"><img src="assets/social_reddit.gif" width="56" alt="Reddit" title="Reddit"></a>&nbsp;&nbsp;
+<a href="https://x.com/khavishauckaloo"><img src="assets/social_x.gif" width="56" alt="X" title="X"></a>
 
 </div>
 
