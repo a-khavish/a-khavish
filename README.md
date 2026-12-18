@@ -37,9 +37,9 @@ based in 🇲🇺 Mauritius.
 
 ### See what I am currently doing: <img src="assets/hot.gif" align="middle" alt="new">
 
-<!--RECENT_ACTIVITY:start-->
-loading my latest project... (this refreshes automatically every 6 hours)
-<!--RECENT_ACTIVITY:end-->
+<!--LATEST_REPO:start-->
+[Latest development](https://github.com/khavishauckaloo)
+<!--LATEST_REPO:end-->
 
 👉 [**see all my repos**](https://github.com/khavishauckaloo?tab=repositories)
 
