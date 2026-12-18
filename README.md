@@ -38,7 +38,7 @@ based in 🇲🇺 Mauritius.
 ### See what I am currently doing: <img src="assets/hot.gif" align="middle" alt="new">
 
 <!--LATEST_REPO:start-->
-[Latest development](https://github.com/khavishauckaloo/a-khavish.github.io)
+[Latest development](https://github.com/khavishauckaloo/tuckbox)
 <!--LATEST_REPO:end-->
 
 👉 [**see all my repos**](https://github.com/khavishauckaloo?tab=repositories)
