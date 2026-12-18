@@ -29,9 +29,9 @@ def api(path):
         return json.load(response)
 
 
-# Get public repositories, sorted by latest push.
+# Get public repositories, sorted by latest created repo aka most recent one.
 repos = api(
-    f"/users/{USER}/repos?sort=pushed&direction=desc&per_page=100&type=owner"
+    f"/users/{USER}/repos?sort=created&direction=desc&per_page=100&type=owner"
 )
 
 # Ignore forks, archived repositories and the profile repository.
