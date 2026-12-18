@@ -16,7 +16,7 @@
 
 <br>
 
-hey there, i'm **Khavish** 👋 i write code, i'm a big music lover, and yes, i will say hi to your dog before i say hi to you. 🐶
+Hey there, i'm **Khavish** 👋 i write code, i'm a big music lover, and yes, i will say hi to your 🐶 before i say hi to you.
 based in 🇲🇺 Mauritius.
 
 <div align="center">
