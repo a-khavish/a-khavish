@@ -64,3 +64,14 @@ Each project icon resolves in this order, so a missing file never breaks a page:
 1. `.github/icon.png` in the project's own repository
 2. `assets/shots/<name>.png` in the website repository
 3. the built-in line glyph
+
+## License
+
+I've released the **code** here under the [MIT License](LICENSE): `scripts/`
+and anything generated from `links.ini`. Use it, change it, build on it. Just
+keep the `LICENSE` file in any copy, and I'd love a link back if you do.
+
+It does **not** cover my personal content, which I'm not licensing for reuse:
+the GIFs in `assets/` (several have my name rendered into them), my written
+words, and my name and likeness. If you reuse this, generate your own GIFs with
+`scripts/make_gifs.py` and put your own words in `links.ini`.

@@ -66,3 +66,7 @@ based in 🇲🇺 Mauritius.
 <br>
 
 <img src="assets/mario.gif" alt="mario running" width="100%">
+
+<div align="center">
+<sub>Code under the <a href="LICENSE">MIT License</a> · <a href="WORKFLOW.md#license">what it covers</a></sub>
+</div>
