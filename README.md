@@ -30,7 +30,7 @@ based in 🇲🇺 Mauritius.
 <div align="center">
 <img src="assets/equalizer.gif" alt="equalizer" width="560">
 <br>
-<sub>♪ now playing: <a href="https://youtu.be/tXxjrwk2-r8">UB40 - Kingston Town</a></sub>
+<sub>🎧 now playing: <a href="https://youtu.be/tXxjrwk2-r8" target="_blank" rel="noopener noreferrer">UB40 - Kingston Town</a></sub>
 </div>
 
 <br>
