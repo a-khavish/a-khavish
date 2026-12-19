@@ -1,0 +1,44 @@
+HOW TO UPDATE THE PROFILE README
+================================
+
+Every link in README.md lives in links.ini:
+the social badges, the "currently doing" link, the "see all my repos" link,
+and the now-playing line.
+
+Copy each command below and paste it as ONE line.
+
+
+STEP 1 - go to the repo on your computer
+
+cd ~/projects/khavishauckaloo
+
+
+STEP 2 - open the file and edit it
+
+nano links.ini
+
+In nano: save with Ctrl+O then Enter, exit with Ctrl+X.
+Or use any editor you like, for example:  code links.ini
+
+
+STEP 3 - apply it and publish
+
+python3 scripts/update_readme.py && git add -A && git commit -m "Update links" && git push
+
+The README updates as soon as the push finishes.
+
+
+THINGS NOT TO EDIT BY HAND
+==========================
+
+Anything between a pair of markers in README.md is generated from links.ini:
+
+  SOCIAL        the badge row near the top
+  LATEST_REPO   the "See what I am currently doing" link
+  REPOS         the "see all my repos" line
+  MUSIC         the now-playing line
+
+Edit links.ini instead. A hand edit between the markers is overwritten the
+next time the script runs.
+
+See WORKFLOW.md for how a new project reaches the website.

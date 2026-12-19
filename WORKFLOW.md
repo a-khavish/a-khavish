@@ -9,6 +9,8 @@ Two repositories, one plain text file in each. No scheduled jobs, no tokens.
 
 Commit and push afterwards. That is the whole system.
 
+The exact commands, ready to copy, are in [UPDATE.txt](UPDATE.txt).
+
 ## Adding a project to the website
 
 No commit to the website repository is needed.
