@@ -1,115 +1,72 @@
+#!/usr/bin/env python3
+"""Fills the generated blocks in README.md from links.ini.
 
-"""Updates the generated blocks in README.md.
+Run after editing links.ini:   python3 scripts/update_readme.py
 
-Two blocks are kept in sync with GitHub:
-  LATEST_REPO  the most recently created public repository
-  SOCIAL       the social badge row, taken from the profile links
+Everything between a pair of <!--NAME:start--> / <!--NAME:end--> comments in
+README.md is generated. Edit links.ini, not the README, or your change is
+overwritten the next time this runs.
 """
 
-import json
+import configparser
 import os
 import re
-import urllib.request
 
-USER = os.environ.get("GH_USER", "khavishauckaloo")
-TOKEN = os.environ.get("GITHUB_TOKEN")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+README = os.path.join(ROOT, "README.md")
 
-# Profile link hosts, in the order they should appear, with their badge.
-SOCIAL = [
-    ("github.com", "social_github.gif", "GitHub"),
-    ("linkedin.com", "social_linkedin.gif", "LinkedIn"),
-    ("reddit.com", "social_reddit.gif", "Reddit"),
-    ("x.com", "social_x.gif", "X"),
-    ("twitter.com", "social_x.gif", "X"),
-]
+# links.ini key -> how the badge is labelled
+LABELS = {"github": "GitHub", "linkedin": "LinkedIn", "reddit": "Reddit", "x": "X"}
+
+cfg = configparser.ConfigParser()
+if not cfg.read(os.path.join(ROOT, "links.ini"), encoding="utf-8"):
+    raise SystemExit("links.ini not found")
 
 
-def api(path):
-    req = urllib.request.Request(
-        f"https://api.github.com{path}",
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "readme-updater"
-        }
-    )
-
-    if TOKEN:
-        req.add_header("Authorization", f"Bearer {TOKEN}")
-
-    with urllib.request.urlopen(req) as response:
-        return json.load(response)
-
-
-def host_of(url):
-    host = url.split("//", 1)[-1].split("/", 1)[0].lower()
-    return host[4:] if host.startswith("www.") else host
-
-
-def fill(content, name, block):
-    """Replaces the text between the <!--name:start--> and <!--name:end--> markers."""
+def fill(text, name, block):
+    """Replaces whatever sits between the markers named `name`."""
     start, end = f"<!--{name}:start-->", f"<!--{name}:end-->"
+    if start not in text:
+        raise SystemExit(f"{start} is missing from README.md")
     return re.sub(
         re.escape(start) + r".*?" + re.escape(end),
         lambda _: f"{start}\n{block}\n{end}",
-        content,
-        flags=re.S
+        text,
+        flags=re.S,
     )
 
 
-def latest_repo_block():
-    # Get public repositories, sorted by latest created repo aka most recent one.
-    repos = api(
-        f"/users/{USER}/repos?sort=created&direction=desc&per_page=100&type=owner"
-    )
-
-    # Ignore forks, archived repositories and the profile repository.
-    repos = [
-        repo for repo in repos
-        if not repo["fork"]
-        and not repo["archived"]
-        and repo["name"].lower() != USER.lower()
-    ]
-
-    link = repos[0]["html_url"] if repos else f"https://github.com/{USER}"
-    return f"[Latest development]({link})"
+def social():
+    rows = []
+    for key, url in cfg.items("social"):
+        label = LABELS.get(key, key.title())
+        rows.append(
+            f'<a href="{url}"><img src="assets/social_{key}.gif" '
+            f'width="56" alt="{label}" title="{label}"></a>'
+        )
+    return "&nbsp;&nbsp;\n".join(rows)
 
 
-def social_block():
-    # The profile is the source of truth. GitHub itself is always shown first.
-    found = {"github.com": f"https://github.com/{USER}"}
+blocks = {
+    "SOCIAL": social(),
+    "LATEST_REPO": f'[{cfg.get("current", "label")}]({cfg.get("current", "url")})',
+    "REPOS": f'👉 [**see all my repos**]({cfg.get("repos", "url")})',
+    "MUSIC": (
+        f'<sub>🎧 now playing: <a href="{cfg.get("music", "url")}" target="_blank"'
+        f' rel="noopener noreferrer">{cfg.get("music", "title")}</a></sub>'
+    ),
+}
 
-    for account in api(f"/users/{USER}/social_accounts"):
-        url = account.get("url") or ""
-        if url:
-            found.setdefault(host_of(url), url)
+with open(README, encoding="utf-8") as f:
+    before = f.read()
 
-    rows = [
-        f'<a href="{found[host]}"><img src="assets/{gif}" width="56" alt="{label}" title="{label}"></a>'
-        for host, gif, label in SOCIAL
-        if host in found
-    ]
+after = before
+for name, block in blocks.items():
+    after = fill(after, name, block)
 
-    # Drop the duplicate when both x.com and twitter.com point at the same place.
-    seen, unique = set(), []
-    for row in rows:
-        if row not in seen:
-            seen.add(row)
-            unique.append(row)
-
-    return "&nbsp;&nbsp;\n".join(unique)
-
-
-readme = os.path.join(os.path.dirname(__file__), "..", "README.md")
-
-with open(readme, encoding="utf-8") as file:
-    content = file.read()
-
-updated = fill(content, "LATEST_REPO", latest_repo_block())
-updated = fill(updated, "SOCIAL", social_block())
-
-if updated != content:
-    with open(readme, "w", encoding="utf-8") as file:
-        file.write(updated)
-    print("README updated.")
+if after != before:
+    with open(README, "w", encoding="utf-8") as f:
+        f.write(after)
+    print("README updated from links.ini")
 else:
-    print("README is already up to date.")
+    print("README already matches links.ini")

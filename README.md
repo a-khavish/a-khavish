@@ -7,7 +7,7 @@
 <img src="assets/terminal.gif" alt="terminal: whoami" width="560">
 
 <!--SOCIAL:start-->
-<a href="https://github.com/khavishauckaloo"><img src="assets/social_github.gif" width="56" alt="GitHub" title="GitHub"></a>&nbsp;&nbsp;
+<a href="https://khavishauckaloo.github.io/"><img src="assets/social_github.gif" width="56" alt="GitHub" title="GitHub"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/khavishauckaloo/"><img src="assets/social_linkedin.gif" width="56" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
 <a href="https://www.reddit.com/user/Legal_Service7920/"><img src="assets/social_reddit.gif" width="56" alt="Reddit" title="Reddit"></a>&nbsp;&nbsp;
 <a href="https://x.com/khavishauckaloo"><img src="assets/social_x.gif" width="56" alt="X" title="X"></a>
@@ -31,7 +31,9 @@ based in 🇲🇺 Mauritius.
 <div align="center">
 <img src="assets/equalizer.gif" alt="equalizer" width="560">
 <br>
+<!--MUSIC:start-->
 <sub>🎧 now playing: <a href="https://youtu.be/tXxjrwk2-r8" target="_blank" rel="noopener noreferrer">UB40 - Kingston Town</a></sub>
+<!--MUSIC:end-->
 </div>
 
 <br>
@@ -42,7 +44,11 @@ based in 🇲🇺 Mauritius.
 [Latest development](https://github.com/khavishauckaloo/tuckbox)
 <!--LATEST_REPO:end-->
 
+<!--REPOS:start-->
 👉 [**see all my repos**](https://github.com/khavishauckaloo?tab=repositories)
+<!--REPOS:end-->
+
+🛠️ [**how I add a project**](WORKFLOW.md)
 
 <br>
 
