@@ -8,7 +8,7 @@ and the now-playing line.
 Copy each command below and paste it as ONE line.
 
 
-STEP 1 - go to the repo on your computer
+STEP 1 - go to the repo on your computer ('khavishauckaloo' because it is my repo name)
 
 cd ~/projects/khavishauckaloo
 
@@ -42,3 +42,16 @@ Edit links.ini instead. A hand edit between the markers is overwritten the
 next time the script runs.
 
 See WORKFLOW.md for how a new project reaches the website.
+
+REUSING THIS
+============
+
+Nothing in scripts/update_readme.py is tied to my account. Everything
+comes from links.ini.
+
+Change the values there to your own. Each badge under [social] needs a
+matching assets/social_<name>.gif beside it, so if you add a new one,
+add its gif too.
+
+The folder paths in the commands above are just where I keep my clones.
+Use wherever you cloned it.
