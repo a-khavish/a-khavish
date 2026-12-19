@@ -45,7 +45,9 @@ based in 🇲🇺 Mauritius.
 <!--LATEST_REPO:end-->
 
 <!--REPOS:start-->
-👉 [**see all my repos**](https://github.com/khavishauckaloo?tab=repositories)
+GitHub shows you code first. If you would rather see what the things actually are - screenshots, plain English, and a download button - my site lays them all out.
+
+👉 [**Browse my projects**](https://khavishauckaloo.github.io/projects.html)
 <!--REPOS:end-->
 
 🛠️ [**how I add a project**](WORKFLOW.md)

@@ -50,7 +50,8 @@ def social():
 blocks = {
     "SOCIAL": social(),
     "LATEST_REPO": f'[{cfg.get("current", "label")}]({cfg.get("current", "url")})',
-    "REPOS": f'👉 [**see all my repos**]({cfg.get("repos", "url")})',
+    "REPOS": (f'{cfg.get("repos", "blurb", fallback="").strip()}\n\n'
+              f'👉 [**{cfg.get("repos", "label", fallback="Browse my projects")}**]({cfg.get("repos", "url")})').strip(),
     "MUSIC": (
         f'<sub>🎧 now playing: <a href="{cfg.get("music", "url")}" target="_blank"'
         f' rel="noopener noreferrer">{cfg.get("music", "title")}</a></sub>'
